@@ -49,7 +49,7 @@ This application solves that problem by:
 - TypeScript
 - Vite
 - Tailwind CSS
-- Chart library (Recharts / Chart.js)
+- Chart library (Recharts)
 
 ### Data Handling
 - CSV file upload
@@ -83,32 +83,6 @@ Records are compared using:
   Record exists in Dataset A but not in Dataset B.
 
 Each mismatched record includes a clear **reason for mismatch**.
-
----
-
-## 📂 Project Structure
-src/
-├── components/
-│ ├── ui/
-│ ├── FileUpload.tsx
-│ ├── Header.tsx
-│ ├── NavLink.tsx
-│ ├── ReconciliationCharts.tsx
-│ ├── ResultsTable.tsx
-│ └── SummaryCards.tsx
-│
-├── hooks/
-├── pages/
-├── types/
-├── utils/
-│
-├── App.tsx
-├── App.css
-├── main.tsx
-└── index.css
-
-yaml
-Copy code
 
 ---
 
